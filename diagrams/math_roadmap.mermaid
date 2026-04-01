@@ -1,0 +1,118 @@
+%%{init: {'theme': 'base', 'themeVariables': {'primaryColor': '#4a90d9', 'primaryTextColor': '#fff', 'primaryBorderColor': '#2c5f8a', 'lineColor': '#888'}}}%%
+flowchart TD
+    ST["**Set Theory**
+    - Sets, operations, power sets
+    - Relations, partitions
+    - Entry point"]
+    FT["**Functions & Mappings**
+    - Injections, surjections, bijections
+    - Isomorphisms
+    - HSV↔RGB, ℤ₅↔rotations
+    - ℤ+addition ↔ ℝ⁺·multiplication"]
+    TOP["**Topology**
+    - Open & closed sets, closeness
+    - Continuity via preimages
+    - Borel sets"]
+    REALS["**Real Numbers**
+    - ⚑ Reference node
+    - Assumed, not constructed"]
+    MT["**Measure Theory**
+    - σ-algebras
+    - Measures, countable additivity
+    - Measurable functions"]
+    HR["**Hyperreal Numbers**
+    - Infinitesimals
+    - Ultrafilters (sketch only)
+    - Ordered field extending ℝ"]
+    SM["**Smoothness & Continuity**
+    - Algebraic definition
+    - Continuous = infinitesimal in → out
+    - Smooth = iterable ratio
+    - No derivatives needed"]
+    LI["**Lebesgue Integration**
+    - Horizontal slicing
+    - Integration w.r.t. a measure
+    - Lebesgue vs. Riemann"]
+    DIFF["**Differentiation**
+    - Derivative as infinitesimal ratio
+    - Higher-order derivatives
+    - Jacobians"]
+    PROB["**Probability Spaces**
+    - Measure theory, total measure = 1
+    - Random variables
+    - Distributions, expectation"]
+    MVC["**Multivariable Calculus**
+    - Partial derivatives, Jacobians
+    - Chain rule on manifolds"]
+    PFAM["**Parameterized Families of Distributions**
+    - e.g. all 𝒩(μ,σ)
+    - Forms a surface in parameter space
+    - Bridge to geometry"]
+    PHYS["**Physics Examples**
+    - Energy functionals, Lagrangians
+    - Variational calculus
+    - Action minimization"]
+    ODE["**Dynamics on Manifolds**
+    - Vector fields, flows
+    - Differential equations
+    - No metric needed"]
+    MFLD["**Smooth Manifolds**
+    - Charts, atlases
+    - Smooth coordinate transitions
+    - Abstract definition"]
+    RIEM["**Riemannian Geometry**
+    - Metric on tangent spaces
+    - Geodesics, distance, curvature
+    - Added structure, not intrinsic"]
+    TB["**Tangent Spaces & Tangent Bundle**
+    - Local linear approximation
+    - Bundle of all tangent spaces
+    - Is itself a smooth manifold
+    - Primary destination ★"]
+    IG["**Information Geometry**
+    - Statistical manifolds
+    - Fisher information metric
+    - Geodesics = estimation algorithms"]
+    ST --> FT
+    ST --> TOP
+    FT --> TOP
+    TOP --> MT
+    ST --> MT
+    MT --> LI
+    MT --> PROB
+    ST --> REALS
+    REALS --> HR
+    TOP --> HR
+    HR --> SM
+    SM --> DIFF
+    DIFF --> MVC
+    LI --> PHYS
+    MVC --> PHYS
+    PROB --> PFAM
+    PROB --> LI
+    PHYS --> ODE
+    PHYS --> MFLD
+    PFAM --> MFLD
+    MVC --> MFLD
+    MFLD --> TB
+    MFLD --> RIEM
+    TB --> RIEM
+    RIEM --> IG
+    TB --> IG
+    PFAM --> IG
+    classDef foundation fill:#4a90d9,color:#fff,stroke:#2c5f8a,stroke-width:1.5px
+    classDef measure fill:#7b5ea7,color:#fff,stroke:#4a3570,stroke-width:1.5px
+    classDef calculus fill:#2e8b57,color:#fff,stroke:#1a5c38,stroke-width:1.5px
+    classDef probability fill:#c17f24,color:#fff,stroke:#8a5a18,stroke-width:1.5px
+    classDef physics fill:#b85450,color:#fff,stroke:#7a3230,stroke-width:1.5px
+    classDef geometry fill:#1a7a8a,color:#fff,stroke:#0f4f5a,stroke-width:1.5px
+    classDef endpoint fill:#2c2c6e,color:#fff,stroke:#111133,stroke-width:2px
+    classDef reference fill:#888,color:#fff,stroke:#555,stroke-width:1.5px,stroke-dasharray:5 5
+    class ST,FT,TOP foundation
+    class MT,LI measure
+    class HR,SM,DIFF,MVC calculus
+    class PROB,PFAM probability
+    class PHYS,ODE physics
+    class MFLD,RIEM,IG geometry
+    class TB endpoint
+    class REALS reference
